@@ -13,4 +13,4 @@ ZIP Inspector is a client-side web application that allows users to inspect the 
 
 ## AI Disclosure
 
-Artifical Intelligence is used in assisting the design and the code of the file view interface.
+Artificial Intelligence was used to assist with the design and implementation of the file viewing interface.
